@@ -1,0 +1,1 @@
+I learned these lessons from mohir.dev courses. This was the first step for me to learn the Go programming language. Through this course, I also briefly introduced Go Routines and Channels, which are the heart of the Go programming language.
